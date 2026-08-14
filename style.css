@@ -3,6 +3,11 @@
     margin: 0;
     box-sizing: border-box;
 }
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
 ul{
     list-style-type:none;
 }
@@ -13,11 +18,13 @@ ul{
 .navbar{
  padding: 21.84px 0;
 }
-.navbar .container{
-display:flex;
-flex-wrap: wrap;
-    align-items: center;
+.navbar .row{
     justify-content: space-between;
+}
+.collections .row{
+    width: calc(100% - 90px) / 4;
+     justify-content: space-between;
+     text-align: center;
 }
 .items ul{
       text-decoration:none ;
